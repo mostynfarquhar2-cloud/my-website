@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mostyn Farquhar — Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio and project showcase for Mostyn Farquhar. Electrical & Electronic Engineering, robotics/ROV, data, and hands‑on build experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;--card:#0f1521;--ink:#e7edf3;--muted:#9fb0c3;--line:#1e293b;--accent:#60a5fa;--accent2:#22d3ee;--ok:#10b981;--warn:#f59e0b;--radius:16px
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:
+      radial-gradient(1200px 800px at 10% -10%, rgba(34,211,238,.10), transparent 50%),
+      radial-gradient(900px 600px at 110% 0%, rgba(96,165,250,.12), transparent 50%), var(--bg);
+      color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:min(1100px,92%);margin:0 auto}
+    header{position:sticky;top:0;z-index:40;backdrop-filter:saturate(140%) blur(10px);
+      background:linear-gradient(to bottom, rgba(11,15,20,.95), rgba(11,15,20,.6));border-bottom:1px solid rgba(255,255,255,.05)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{font-weight:800;letter-spacing:.4px}
+    .brand span{color:var(--accent2)}
+    .nav a{margin-left:16px;color:var(--muted);font-weight:600}
+
+    .hero{padding:68px 0 36px;display:grid;gap:18px}
+    .hero h1{font-size:clamp(30px,4vw,48px);line-height:1.1;margin:0}
+    .hero p{max-width:800px;color:var(--muted);margin:0}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .btn{border:1px solid rgba(255,255,255,.12);padding:12px 16px;border-radius:12px;background:#0e1622;color:var(--ink);font-weight:700;cursor:pointer}
+    .btn.primary{border:none;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#07111d;box-shadow:0 10px 24px rgba(45,115,255,.35)}
+
+    section{padding:30px 0}
+    h2{font-size:clamp(22px,2.4vw,28px);margin:6px 0 6px}
+    .muted{color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .card{grid-column:span 12;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:18px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+    @media(min-width:760px){.card{grid-column:span 6}}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{border:1px solid rgba(255,255,255,.12);padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600;font-size:13px}
+
+    .timeline{border-left:2px solid rgba(255,255,255,.08);padding-left:14px;margin-left:6px}
+    .tl{margin:14px 0}
+    .tl strong{display:block}
+
+    .proj{display:grid;gap:10px}
+    .proj h3{margin:0}
+    .proj .meta{color:var(--muted);font-size:14px}
+    .proj .links{display:flex;gap:12px;flex-wrap:wrap}
+
+    .footer{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding:18px 0 38px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap}
+    .kbd{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0d1220;border:1px solid rgba(255,255,255,.12);padding:2px 6px;border-radius:8px}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mostyn Farquhar",
+    "jobTitle": "Engineer (Electrical & Electronics)",
+    "url": "https://your-domain-or-github-pages-link",
+    "sameAs": ["https://github.com/mostynfarquhar2-cloud", "https://www.linkedin.com/in/YOUR-LINK"]
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="brand">Mostyn <span>Farquhar</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Engineer with a build-first mindset.</h1>
+    <p>Electrical & Electronic Engineering graduate applying for hands-on engineering roles. I design, build, and debug: from ROVs and embedded systems to data-driven analysis. Comfortable on the bench, under a car bonnet, or in Python.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View projects</a>
+      <a class="btn" href="assets/Mostyn_Farquhar_CV.pdf" download>Download CV (PDF)</a>
+      <a class="btn" href="https://github.com/mostynfarquhar2-cloud" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/YOUR-LINK" target="_blank" rel="noreferrer">LinkedIn</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Background</h2>
+    <p class="muted">Aberdeen-based engineer with strong practical experience: ROV design/build, electronics prototyping, fault-finding and repair (automotive & electronics), and data analysis. Comfortable taking ambiguous problems to working hardware.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Core Skills</h2>
+    <div class="skills">
+      <span class="chip">Electronics design & PCB bring-up</span>
+      <span class="chip">Embedded (Arduino/STM32)</span>
+      <span class="chip">Robotics / ROV systems</span>
+      <span class="chip">Python</span>
+      <span class="chip">C / C++</span>
+      <span class="chip">MATLAB</span>
+      <span class="chip">Signal processing</span>
+      <span class="chip">Sensors & instrumentation</span>
+      <span class="chip">Control systems</span>
+      <span class="chip">Soldering & rework</span>
+      <span class="chip">Test & measurement (oscilloscope, DMM)</span>
+      <span class="chip">Automotive diagnostics</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card proj">
+        <h3>Underwater ROV — Design & Competition Build</h3>
+        <div class="meta">Role: Electronics & systems integration • Tech: brushless thrusters, ESCs, tether comms, camera/lighting, sealed enclosures</div>
+        <p>Designed and assembled an ROV for a national competition. Integrated motor drivers, camera, and sensor suite; implemented power distribution and waterproof connectors; led bench testing and buoyancy/trim tuning. Produced documentation and wiring schematics to competition standard.</p>
+        <div class="links"><a href="#">Gallery (add images)</a> <a href="#">Schematic (PDF)</a></div>
+      </article>
+      <article class="card proj">
+        <h3>Embedded Sensor Node for Condition Monitoring</h3>
+        <div class="meta">Role: Firmware & hardware • Tech: STM32/Arduino, I2C sensors, SD logging, Python analysis</div>
+        <p>Built a low-cost data-logging node for vibration/temperature monitoring. Implemented oversampling, calibration routines, and CSV logging; analyzed datasets in Python to detect anomalies and drift.</p>
+        <div class="links"><a href="#">Code (GitHub)</a></div>
+      </article>
+      <article class="card proj">
+        <h3>Automotive OBD-II Health Reporter</h3>
+        <div class="meta">Role: Diagnostics & scripting • Tech: ELM327, Python, Pandas</div>
+        <p>Scripted a tool to pull OBD-II PIDs and generate a concise health report for customers (oil life, misfires, STFT/LTFT, codes). Used during services to baseline vehicles and catch issues early.</p>
+        <div class="links"><a href="#">Repo (GitHub)</a></div>
+      </article>
+      <article class="card proj">
+        <h3>Power Electronics: DC‑DC Converter (Prototype)</h3>
+        <div class="meta">Role: Design & test • Tech: Buck topology, MOSFET gate drive, thermal management</div>
+        <p>Prototyped a high‑efficiency buck converter; simulated switching behavior, selected components for current/thermal constraints, and validated efficiency vs. load.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Relevant Experience</h2>
+    <div class="timeline">
+      <div class="tl">
+        <strong>Independent mechanic & electronics repair — Self‑employed</strong>
+        <span class="muted">Diagnostics, servicing, electrical troubleshooting, customer reporting.</span>
+      </div>
+      <div class="tl">
+        <strong>Swim safety & operations — Stonehaven Pools</strong>
+        <span class="muted">NPLQ certified. Emergency response, equipment checks, operations support, and training new lifeguards.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education & Certifications</h2>
+    <ul>
+      <li><strong>BEng Electrical & Electronic Engineering</strong> — University of Strathclyde</li>
+      <li><strong>Chemistry (earlier study)</strong> — University of St Andrews</li>
+      <li><strong>NPLQ</strong> — National Pool Lifeguard Qualification</li>
+      <li><strong>Additional:</strong> Python, MATLAB, electronics labs, robotics/ROV competition experience</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="muted">Based in Aberdeen, open to UK opportunities. Best way to reach me is email or LinkedIn.</p>
+    <div class="skills" style="margin-top:8px">
+      <a class="chip" href="mailto:your.email@example.com">your.email@example.com</a>
+      <a class="chip" href="https://www.linkedin.com/in/YOUR-LINK" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a class="chip" href="https://github.com/mostynfarquhar2-cloud" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="container footer">
+  <div>© <span id="year"></span> Mostyn Farquhar</div>
+  <div>Tip: Edit this file and push to GitHub Pages. Press <span class="kbd">Ctrl</span>+<span class="kbd">F</span> for “YOUR-LINK” to replace placeholders.</div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));
+</script>
+</body>
+</html>
